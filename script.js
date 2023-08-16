@@ -1,4 +1,4 @@
-//from locomotive scroll trigger codepen
+// from locomotive scroll trigger codepen
 // function init() {
 //   gsap.registerPlugin(ScrollTrigger);
 
@@ -75,7 +75,7 @@ function mouseChapta() {
 function nav_page() {
   var nav_div_h1 = document.querySelectorAll(".nav_div_h1");
   var nav_page = document.querySelector("#nav_page");
-  var nav_menu_p = document.querySelectorAll("#menu p");
+  var nav_menu_p = document.querySelectorAll("#menu a");
 
   nav_menu_p.forEach(function (elem) {
     elem.addEventListener("mouseenter", function () {
