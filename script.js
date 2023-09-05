@@ -75,13 +75,13 @@ function mouseChapta() {
 function nav_page() {
   var nav_div_h1 = document.querySelectorAll(".nav_div_h1");
   var nav_page = document.querySelector("#nav_page");
-  var nav_menu_p = document.querySelectorAll("#menu a");
+  var nav_menu_a = document.querySelectorAll("#menu a");
 
-  nav_menu_p.forEach(function (elem) {
+  nav_menu_a.forEach(function (elem) {
     elem.addEventListener("mouseenter", function () {
       nav_page.style.display = "flex";
+      var menuName = elem.getAttribute("menu-name"); //using user deffined attribute
       nav_div_h1.forEach(function (e) {
-        var menuName = elem.getAttribute("menu-name"); //using user deffined attribute
         e.innerHTML = menuName + " " + menuName;
       });
     });
