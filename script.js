@@ -71,6 +71,9 @@ function mouseChapta() {
     }, 100);
   });
 }
+
+
+
 //nay menu me hover karne se uska ek saperate page aa jaye uske liye
 function nav_page() {
   var nav_div_h1 = document.querySelectorAll(".nav_div_h1");
@@ -91,6 +94,9 @@ function nav_page() {
     });
   });
 }
+
+
+
 //MOUSE ENTER ON VIDEO
 function mouseEnterOnVideo() {
   var video = document.querySelector("#video");
@@ -108,6 +114,9 @@ function mouseEnterOnVideo() {
     cusr.style.zIndex = 9;
   });
 }
+
+
+
 //PAGE 2
 function page2() {
   var row1 = document.querySelector("#row1");
@@ -130,6 +139,9 @@ function page2() {
       "url('https://d33wubrfki0l68.cloudfront.net/d8139cdf83ac971c8cbd2a793ed4465ece04ea45/6aca7/assets/services/services__content@1152.webp')";
   });
 }
+
+
+
 //PAGE 3
 function page3() {
   var cusr = document.querySelector(".cursor");
